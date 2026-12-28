@@ -2,7 +2,8 @@
 
 # Exterminatus
 
-> [!IMPORTANT]
+> **⚠️ Important**
+>
 > Public downloads are temporarily suspended pending intellectual property permissions.
 >
 > Development remains active.
