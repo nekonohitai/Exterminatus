@@ -1,0 +1,73 @@
+name: "🐛 Bug Report / Сообщение об ошибке"
+description: Report an application issue / Сообщить об ошибке
+title: "[BUG] "
+labels: ["bug"]
+
+body:
+  - type: input
+    id: version
+    attributes:
+      label: App version / Версия приложения
+      placeholder: "1.4.2"
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: Device / Модель устройства
+      placeholder: "Realme GT Neo 3T"
+    validations:
+      required: true
+
+  - type: input
+    id: android
+    attributes:
+      label: Android version / Версия Android
+      placeholder: "Android 14"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: shizuku
+    attributes:
+      label: Shizuku status / Статус Shizuku
+      options:
+        - Connected / Подключено
+        - Disconnected / Не подключено
+        - Not related / Не относится к ошибке
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug description / Описание ошибки
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Шаги воспроизведения
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior / Ожидаемый результат
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional information / Дополнительная информация
+      description: Do not include tokens, passwords or personal data.
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation / Подтверждение
+      options:
+        - label: I checked for duplicate issues / Я проверил отсутствие дубликатов
+          required: true
