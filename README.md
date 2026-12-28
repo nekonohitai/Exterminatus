@@ -2,6 +2,11 @@
 
 # Exterminatus
 
+> [!IMPORTANT]
+> Public downloads are temporarily suspended pending intellectual property permissions.
+>
+> Development remains active.
+
 **Manage and stop selected Android apps with Shizuku-Next — no root required.**
 
 ![Platform](https://img.shields.io/badge/Android-11%2B-3DDC84?logo=android&logoColor=white)
