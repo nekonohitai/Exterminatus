@@ -1,0 +1,36 @@
+name: "💡 Feature Request / Предложение"
+description: Suggest a new feature / Предложить улучшение
+title: "[FEATURE] "
+labels: ["enhancement"]
+
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category / Категория
+      options:
+        - Interface / Интерфейс
+        - Functionality / Функционал
+        - Performance / Производительность
+        - Widgets / Виджеты
+        - Themes / Оформление
+        - Other / Другое
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Feature description / Описание предложения
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does it solve? / Какую проблему решает?
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional information / Дополнительная информация
