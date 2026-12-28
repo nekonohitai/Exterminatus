@@ -1,0 +1,101 @@
+EXTERMINATUS — PERSONAL NON-COMMERCIAL USE LICENSE
+Version 1.0
+
+Copyright © 2026 neko no hitai. All rights reserved, except as expressly
+granted below or under applicable third-party licenses.
+
+1. Scope
+
+This license applies to the original Exterminatus software and project
+materials to the extent that the person publishing the project as
+"neko no hitai" (the Licensor) has the right to license them. It applies
+to official, unmodified Stable APK releases made available by the
+Licensor through the public Exterminatus repository.
+
+This is a proprietary freeware license, not an open-source license.
+No right to receive or use the application's unpublished source code
+is granted. Private development builds are not covered unless the
+Licensor expressly states otherwise.
+
+2. Permission for personal use
+
+The Licensor grants individuals a non-exclusive, royalty-free license
+to download, install and use the official application on their own
+devices solely for personal, non-commercial purposes.
+
+Individuals may make personal backup copies and share the original,
+unmodified official APK with other individuals free of charge for
+their personal, non-commercial use, provided that this license and
+all applicable copyright and third-party notices accompany the copy.
+Redistributed copies must be identified as authentic official releases
+and must not imply authorization to act on behalf of the Licensor.
+
+3. Restrictions
+
+Without separate permission from the Licensor, the following are
+not authorized under this license:
+
+(a) use in connection with employment, professional activity, business
+    operations or the internal activities of a commercial or other
+    organization, including when no payment is made for the application;
+
+(b) sale, rental, sublicensing for commercial use, or distribution of
+    the application for a fee or as part of a commercial product or
+    service;
+
+(c) publication or distribution of modified, repackaged or re-signed
+    versions of the application;
+
+(d) removal or alteration of copyright, license or attribution notices,
+    or misrepresentation of the origin or official status of the
+    application.
+
+All rights not expressly granted remain reserved. These restrictions
+apply only to rights controlled by the Licensor. They do not restrict
+activities permitted by mandatory applicable law or by an independent
+third-party license.
+
+4. Third-party components
+
+The application may contain independently licensed libraries, fonts,
+assets or other third-party material. Such material remains subject
+to its own license terms and copyright notices, which take precedence
+for that material. Nothing in this license limits rights granted by
+those licenses or grants rights in third-party material that the
+Licensor is not entitled to grant.
+
+5. No guarantee; responsible use
+
+To the extent permitted by applicable law, the application is provided
+"as is", without guarantees of uninterrupted operation, compatibility
+with all devices, fitness for a particular purpose or availability
+of future updates.
+
+Force-stopping applications can interrupt tasks, background activity,
+alarms and notifications. Users should consider the consequences of
+stopping an application and maintain appropriate backups.
+
+To the extent permitted by applicable law, the Licensor is not liable
+for losses or damage resulting from use of, or inability to use, the
+application, including loss of data. Nothing in this license excludes
+or limits liability or statutory rights that cannot lawfully be
+excluded or limited.
+
+6. Termination
+
+The permission granted under this license terminates if its conditions
+are violated. The user must cease exercising the permissions granted
+by this license in that event, except where independently permitted
+by applicable law or a third-party license. Any separate permissions
+granted by third-party licenses are unaffected.
+
+7. Contact
+
+Official public repository:
+https://github.com/nekonohitai/Exterminatus
+
+For permission to use the original application outside these terms,
+contact the Licensor through an appropriate repository contact
+channel. Do not post confidential information in public issues.
+
+The Russian translation is provided in LICENSE.ru.md.
